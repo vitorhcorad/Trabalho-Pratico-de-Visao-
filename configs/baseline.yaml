@@ -1,0 +1,22 @@
+experiment: baseline
+seed: 42
+
+data:
+  root: ./data
+  batch_size: 128
+  num_workers: 2
+  augment: true
+
+model:
+  name: BaselineCNN
+  num_classes: 10
+  dropout_fc: 0.5
+
+training:
+  epochs: 30
+  optimizer: SGD
+  lr: 0.05
+  momentum: 0.9
+  weight_decay: 0.0005
+  scheduler: CosineAnnealingLR
+  loss: CrossEntropyLoss
