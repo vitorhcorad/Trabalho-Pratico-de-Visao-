@@ -1,0 +1,5 @@
+architecture,strategy,best_val_accuracy,best_val_loss,total_parameters,trainable_parameters,training_seconds,checkpoint
+resnet18,frozen,0.8466,0.4662828179359436,11181642,5130,2049.0717235,results/transfer_learning/resnet18_frozen_best.pth
+resnet18,partial,0.9324,0.22818873626589775,11181642,8398858,2976.2657863999993,results/transfer_learning/resnet18_partial_best.pth
+mobilenet_v2,frozen,0.8758,0.36944441965818403,2236682,12810,1940.1982411999998,results/transfer_learning/mobilenet_v2_frozen_best.pth
+mobilenet_v2,partial,0.921,0.24592460670471192,2236682,1218890,2163.1958751,results/transfer_learning/mobilenet_v2_partial_best.pth

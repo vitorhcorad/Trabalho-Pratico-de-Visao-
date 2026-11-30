@@ -1,0 +1,42 @@
+[
+  {
+    "architecture": "resnet18",
+    "strategy": "frozen",
+    "best_val_accuracy": 0.8466,
+    "best_val_loss": 0.4662828179359436,
+    "total_parameters": 11181642,
+    "trainable_parameters": 5130,
+    "training_seconds": 2049.0717235,
+    "checkpoint": "results/transfer_learning/resnet18_frozen_best.pth"
+  },
+  {
+    "architecture": "resnet18",
+    "strategy": "partial",
+    "best_val_accuracy": 0.9324,
+    "best_val_loss": 0.22818873626589775,
+    "total_parameters": 11181642,
+    "trainable_parameters": 8398858,
+    "training_seconds": 2976.2657863999993,
+    "checkpoint": "results/transfer_learning/resnet18_partial_best.pth"
+  },
+  {
+    "architecture": "mobilenet_v2",
+    "strategy": "frozen",
+    "best_val_accuracy": 0.8758,
+    "best_val_loss": 0.36944441965818403,
+    "total_parameters": 2236682,
+    "trainable_parameters": 12810,
+    "training_seconds": 1940.1982411999998,
+    "checkpoint": "results/transfer_learning/mobilenet_v2_frozen_best.pth"
+  },
+  {
+    "architecture": "mobilenet_v2",
+    "strategy": "partial",
+    "best_val_accuracy": 0.921,
+    "best_val_loss": 0.24592460670471192,
+    "total_parameters": 2236682,
+    "trainable_parameters": 1218890,
+    "training_seconds": 2163.1958751,
+    "checkpoint": "results/transfer_learning/mobilenet_v2_partial_best.pth"
+  }
+]
