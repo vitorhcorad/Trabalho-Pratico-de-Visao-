@@ -1,7 +1,7 @@
 """
-Treina e valida os experimentos arquiteturais (apenas treino + validação; o teste NÃO é tocado).
+Treina e valida os experimentos arquiteturais, apenas treino e validação sem alteração no teste.
 
-Uso (a partir da raiz do projeto):
+Comando para utilização (a partir da raiz do projeto):
     python -m src.train                                   # todos os experimentos, seed 42
     python -m src.train --only baseline no_bn residual   # apenas alguns
     python -m src.train --seeds 42 43 44                  # várias seeds (média ± desvio)

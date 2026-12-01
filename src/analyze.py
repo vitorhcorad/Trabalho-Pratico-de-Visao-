@@ -1,7 +1,7 @@
 """
-Consolida os experimentos (validação) em tabela e gráficos vetoriais (PDF).
+Consolida os experimentos da validação em tabela e gráficos vetoriais (PDF).
 
-Uso: python -m src.analyze
+Comando para utilização: python -m src.analyze
 Saídas em results/: summary.csv, summary.tex, val_curves.pdf, train_val_grid.pdf, params_vs_acc.pdf
 """
 import csv

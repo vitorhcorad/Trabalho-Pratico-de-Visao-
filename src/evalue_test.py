@@ -1,8 +1,8 @@
 """
-Avaliação FINAL no conjunto de teste. Rode somente depois de escolher a configuração
+Avaliação final no conjunto de teste que roda somente depois de escolher a configuração
 com base na validação (python -m src.analyze).
 
-Uso: python -m src.evaluate_test --name residual --seed 42
+Comando para utilização: python -m src.evaluate_test --name residual --seed 42
 Saídas em results/test/: <tag>_test.json e <tag>_confusion.pdf
 """
 import argparse

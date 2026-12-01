@@ -1,7 +1,5 @@
 """
-CNN configurável para os experimentos arquiteturais.
-
-A config padrão (CNNConfig()) reproduz exatamente o BaselineCNN.
+CNN configurável para os experimentos arquiteturais. A config padrão (CNNConfig()) reproduz exatamente o BaselineCNN.
 Cada experimento é o baseline com UMA única alteração (dataclasses.replace).
 """
 from dataclasses import dataclass, replace
