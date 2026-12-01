@@ -1,11 +1,8 @@
 data/
 __pycache__/
 *.pyc
-<<<<<<< HEAD
 .venv/
 *.pth
-=======
-.venv/results/checkpoints/
+results/checkpoints/
 results/checkpoints_debug/
 results/runs_debug/
->>>>>>> fe27efd (CNN própria: baseline, variantes e scripts de experimentos)
