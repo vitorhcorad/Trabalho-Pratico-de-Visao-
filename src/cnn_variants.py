@@ -11,11 +11,12 @@ from src.utils import count_parameters
 
 @dataclass(frozen=True)
 class CNNConfig:
-    channels: tuple = (32, 64, 128)  # um bloco por entrada (define profundidade e largura)
+    channels: tuple = (32, 64, 128)  # um bloco por entrada, o que define a profundidade e largura da rede
     convs_per_block: int = 2
     kernel_size: int = 3
     use_bn: bool = True
-    dropout: float = 0.5  # 0.0 remove a camada de Dropout
+    dropout: float = 0.5  # 0.0 remove a camada de Dropout e isso afetaria nos resultados obtidos
+
     fc_hidden: int = 256
     residual: bool = False
     num_classes: int = 10
@@ -46,12 +47,6 @@ class PlainBlock(nn.Module):
 
 
 class ResidualBlock(nn.Module):
-    """
-    Corpo: [Conv -> BN -> ReLU] x (n-1) -> Conv -> BN
-    Saída: MaxPool(ReLU(corpo(x) + atalho(x))), com atalho = Conv1x1 -> BN
-    (o atalho é sempre uma projeção 1x1, pois o número de canais muda a cada bloco).
-    """
-
     def __init__(self, in_ch, out_ch, k, n_convs, use_bn):
         super().__init__()
         layers = []
@@ -98,7 +93,6 @@ def build_model(cfg: CNNConfig) -> CustomCNN:
 
 BASELINE = CNNConfig()
 
-# Cada entrada altera UMA característica em relação ao baseline.
 EXPERIMENTS = {
     "baseline": BASELINE,
     # Profundidade

@@ -27,7 +27,7 @@ def load_groups():
     for p in sorted(RUNS_DIR.glob("*.json")):
         r = json.loads(p.read_text())
         groups[r["name"]].append(r)
-    return {n: groups[n] for n in EXPERIMENTS if n in groups}  # ordem do dicionário de experimentos
+    return {n: groups[n] for n in EXPERIMENTS if n in groups}  # ordem do dicionário de experimentos arquiteturais
 
 
 def mean_std(values):

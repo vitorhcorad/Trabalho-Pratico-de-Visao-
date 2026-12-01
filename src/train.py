@@ -23,7 +23,7 @@ from src.utils import count_parameters, set_seed
 RUNS_DIR = Path("results/runs")
 CKPT_DIR = Path("results/checkpoints")
 
-# Hiperparâmetros FIXOS para todos os experimentos (definidos antes de comparar).
+# Hiperparâmetros FIXOS para todos os experimentos, que são definidos antes de comparar
 HYPERPARAMS = {
     "loss": "CrossEntropyLoss",
     "optimizer": "AdamW",
@@ -35,10 +35,8 @@ HYPERPARAMS = {
     "augment": True,
 }
 
-# Ajustes por experimento, se (e somente se) forem necessários. Documentar no relatório!
-# Exemplo: {"no_bn": {"lr": 3e-4}}
+# Ajustes por experiments quando forem necessários
 HP_OVERRIDES = {}
-
 
 def get_device() -> torch.device:
     return torch.device("cuda" if torch.cuda.is_available() else "cpu")
