@@ -1,0 +1,4 @@
+modelo,val_accuracy,test_accuracy,total_parameters,trainable_parameters,training_minutes,inference_imgs_per_s,inference_latency_ms
+"CNN própria (depth_deep, seed 42)",0.9018,0.8987,1241578,1241578,52.463522400616846,19749.25270357137,1.2566810000043915
+ResNet-18 (descongelamento parcial),0.9324,0.9243,11181642,8398858,49.60442977333332,2840.9844244663855,1.808868000007351
+MobileNetV2 (descongelamento parcial),0.921,0.918,2236682,1218890,36.053264585,2104.723039175711,4.115354000005027

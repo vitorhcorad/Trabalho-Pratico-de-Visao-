@@ -1,0 +1,16 @@
+modelo,classe_a,classe_b,erros_total,a_predito_como_b,b_predito_como_a
+"CNN própria (depth_deep, seed 42)",gato,cachorro,189,91,98
+"CNN própria (depth_deep, seed 42)",pássaro,cervo,65,37,28
+"CNN própria (depth_deep, seed 42)",gato,cervo,54,39,15
+"CNN própria (depth_deep, seed 42)",avião,navio,53,31,22
+"CNN própria (depth_deep, seed 42)",pássaro,gato,52,17,35
+ResNet-18 (descongelamento parcial),gato,cachorro,171,98,73
+ResNet-18 (descongelamento parcial),automóvel,caminhão,54,27,27
+ResNet-18 (descongelamento parcial),gato,sapo,52,38,14
+ResNet-18 (descongelamento parcial),cervo,cavalo,46,17,29
+ResNet-18 (descongelamento parcial),pássaro,cervo,45,32,13
+MobileNetV2 (descongelamento parcial),gato,cachorro,167,90,77
+MobileNetV2 (descongelamento parcial),automóvel,caminhão,66,39,27
+MobileNetV2 (descongelamento parcial),cervo,cavalo,44,13,31
+MobileNetV2 (descongelamento parcial),avião,navio,43,27,16
+MobileNetV2 (descongelamento parcial),pássaro,gato,43,22,21

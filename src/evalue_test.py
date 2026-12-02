@@ -2,7 +2,7 @@
 Avaliação final no conjunto de teste que roda somente depois de escolher a configuração
 com base na validação (python -m src.analyze).
 
-Comando para utilização: python -m src.evaluate_test --name residual --seed 42
+Comando para utilização: python -m src.evalue_test --name residual --seed 42
 Saídas em results/test/: <tag>_test.json e <tag>_confusion.pdf
 """
 import argparse

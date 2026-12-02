@@ -1,22 +1,23 @@
+# Hiperparâmetros usados no treino da CNN própria (src/train.py, dicionário HYPERPARAMS).
+# O train.py não lê este arquivo: ele documenta os valores reais dos experimentos.
 experiment: baseline
-seed: 42
+seed: 42  # experimentos também repetidos com seeds 43 e 44
 
 data:
   root: ./data
   batch_size: 128
   num_workers: 2
-  augment: true
+  augment: true  # RandomCrop(32, padding=4) + RandomHorizontalFlip
 
 model:
-  name: BaselineCNN
+  name: CustomCNN (CNNConfig padrão = BaselineCNN)
   num_classes: 10
   dropout_fc: 0.5
 
 training:
-  epochs: 30
-  optimizer: SGD
-  lr: 0.05
-  momentum: 0.9
+  epochs: 40
+  optimizer: AdamW
+  lr: 0.001
   weight_decay: 0.0005
   scheduler: CosineAnnealingLR
   loss: CrossEntropyLoss

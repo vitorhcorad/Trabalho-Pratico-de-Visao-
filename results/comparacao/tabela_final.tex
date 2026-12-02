@@ -1,0 +1,9 @@
+\begin{tabular}{lrrrrrrr}
+\hline
+Modelo & Val. (\%) & Teste (\%) & Parâmetros & Treináveis & Treino (min) & Inferência (img/s) & Latência (ms) \\
+\hline
+CNN própria (depth\_deep, seed 42) & 90,18 & 89,87 & 1.241.578 & 1.241.578 & 52,5 & 19.749 & 1,26 \\
+ResNet-18 (descongelamento parcial) & 93,24 & 92,43 & 11.181.642 & 8.398.858 & 49,6 & 2.840 & 1,81 \\
+MobileNetV2 (descongelamento parcial) & 92,10 & 91,80 & 2.236.682 & 1.218.890 & 36,1 & 2.104 & 4,12 \\
+\hline
+\end{tabular}

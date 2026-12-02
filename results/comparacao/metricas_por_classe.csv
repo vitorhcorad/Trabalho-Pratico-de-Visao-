@@ -1,0 +1,31 @@
+modelo,classe,precision,recall,f1
+"CNN própria (depth_deep, seed 42)",avião,0.9047141424272819,0.902,0.9033550325488233
+"CNN própria (depth_deep, seed 42)",automóvel,0.9592039800995025,0.964,0.9615960099750623
+"CNN própria (depth_deep, seed 42)",pássaro,0.8546168958742633,0.87,0.8622398414271556
+"CNN própria (depth_deep, seed 42)",gato,0.8081761006289309,0.771,0.7891504605936541
+"CNN própria (depth_deep, seed 42)",cervo,0.8602455146364495,0.911,0.8848955803788248
+"CNN própria (depth_deep, seed 42)",cachorro,0.8454545454545455,0.837,0.8412060301507537
+"CNN própria (depth_deep, seed 42)",sapo,0.9307923771313942,0.928,0.929394091136705
+"CNN própria (depth_deep, seed 42)",cavalo,0.9496327387198321,0.905,0.9267793138760881
+"CNN própria (depth_deep, seed 42)",navio,0.9327485380116959,0.957,0.9447186574531096
+"CNN própria (depth_deep, seed 42)",caminhão,0.9410589410589411,0.942,0.9415292353823088
+ResNet-18 (descongelamento parcial),avião,0.9462686567164179,0.951,0.9486284289276808
+ResNet-18 (descongelamento parcial),automóvel,0.9627391742195368,0.956,0.9593577521324637
+ResNet-18 (descongelamento parcial),pássaro,0.9380804953560371,0.909,0.9233113255459624
+ResNet-18 (descongelamento parcial),gato,0.8637339055793991,0.805,0.8333333333333334
+ResNet-18 (descongelamento parcial),cervo,0.8915547024952015,0.929,0.9098922624877571
+ResNet-18 (descongelamento parcial),cachorro,0.8446969696969697,0.892,0.8677042801556422
+ResNet-18 (descongelamento parcial),sapo,0.930164888457808,0.959,0.9443623830625308
+ResNet-18 (descongelamento parcial),cavalo,0.9496919917864476,0.925,0.9371833839918947
+ResNet-18 (descongelamento parcial),navio,0.9677093844601413,0.959,0.9633350075339026
+ResNet-18 (descongelamento parcial),caminhão,0.9513406156901688,0.958,0.9546586945690084
+MobileNetV2 (descongelamento parcial),avião,0.9386317907444668,0.933,0.9358074222668004
+MobileNetV2 (descongelamento parcial),automóvel,0.9680741503604532,0.94,0.9538305428716388
+MobileNetV2 (descongelamento parcial),pássaro,0.9159067882472138,0.904,0.9099144438852542
+MobileNetV2 (descongelamento parcial),gato,0.8519290928050052,0.817,0.8340990301174067
+MobileNetV2 (descongelamento parcial),cervo,0.887189292543021,0.928,0.9071358748778104
+MobileNetV2 (descongelamento parcial),cachorro,0.864406779661017,0.867,0.8657014478282576
+MobileNetV2 (descongelamento parcial),sapo,0.9246575342465754,0.945,0.9347181008902077
+MobileNetV2 (descongelamento parcial),cavalo,0.9473150962512664,0.935,0.9411172622043281
+MobileNetV2 (descongelamento parcial),navio,0.9407766990291262,0.969,0.9546798029556651
+MobileNetV2 (descongelamento parcial),caminhão,0.9410589410589411,0.942,0.9415292353823088
